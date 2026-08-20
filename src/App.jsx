@@ -1,4 +1,4 @@
-import React from 'react'
+
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 import Home from './pages/home/home'
@@ -9,6 +9,7 @@ import Settings from './pages/settings/settings'
 import Settings_home from './pages/settings/pages/settings_home/settings_home'
 import Edit_theme from './pages/settings/pages/edit_theme/edit_theme'
 import Edit_language from './pages/settings/pages/edit_language/edit_language'
+import "./App.css"
 
 export default function App()  {
   return (

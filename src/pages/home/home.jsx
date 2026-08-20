@@ -1,6 +1,7 @@
 import { useState } from "react";
 import ProductItem from "./../../components/product-item/product_item"
 import { useNavigate } from "react-router-dom";
+import { toast } from "react-hot-toast";
 
 
 function Home() {

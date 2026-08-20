@@ -1,3 +1,31 @@
+:root{
+  --background: #ffffff;
+  --text: #111111;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #111111;
+    --text: #ffffff;
+  }
+}
+
+html.light{
+  --background: #ffffff;
+  --text: #111111;
+}
+
+html.dark{
+   --background: #111111;
+   --text: #ffffff;
+}
+
+button{
+  background-color: var(--background);
+  color: var(--text);
+}
+
+
 .products-list{
   display: flex;
   flex-direction: column;
@@ -8,3 +36,4 @@
 hr{
   width: 100%;
 }
+
