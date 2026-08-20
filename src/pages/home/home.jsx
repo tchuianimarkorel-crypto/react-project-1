@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 
 
 function Home() {
-  const navigate=useNavigate()
+  const navigate = useNavigate()
   const [count, setCount] = useState(60);
   const [name, setName]= useState("Itachi");
   const [products , setProducts] =useState([
@@ -105,15 +105,19 @@ function Home() {
 
 
  function goToLogin(){
-
+    navigate("/login")
  }
 
  function goToProduct_info(){
-
+     navigate("/product_info/666668y9y-hhhh-88hgg")
  }
 
  function goToRegister(){
+    navigate("/register")
+ }
 
+ function goToSetting(){
+  navigate("/settings")
  }
 
 
@@ -121,8 +125,10 @@ function Home() {
     <>
 
     <button onClick={()=>goToLogin()}>go to login</button>
-    <button onClick={()=>goToProfuct_info()}>go to Product_info</button>
+    <button onClick={()=>goToProduct_info()}>go to Product_info</button>
     <button onClick={()=>goToRegister()}>Register</button>
+
+  <button onClick={()=>goToSetting()}>Go to setting</button>
    
      <div>{count}</div>
      <div>{name}</div>
